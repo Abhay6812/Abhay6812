@@ -1,6 +1,8 @@
 # 💫 About Me:
-I'm currently learing 
-
+I’m a second-year B.Tech student in Computer Science and Engineering, specializing in Artificial Intelligence and Machine Learning.
+I’m interested in artificial intelligence, machine learning, data science, and Python. 
+I’m also interested in building AI projects and taking part in hackathons as I continue learning.
+I’m looking to connect with students and others who share these interests and are exploring the field.
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/www.linkedin.com/in/abhaysolanke) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:solankeabhay936@gmail.com) 
